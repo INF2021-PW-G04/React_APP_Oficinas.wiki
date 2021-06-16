@@ -13,7 +13,14 @@ The proposal for this work is a web application that aims to help in the managem
 
 ## Gallery
 
+- Class Diagram
 ![Class Diagram](https://github.com/INF2021-PW-G04/React_APP_Oficinas/blob/main/Diagrama%20de%20classes.PNG "Diagrama de Classes").
+
+- HTML Validation
+![HTML Validation](https://github.com/INF2021-PW-G04/React_APP_Oficinas/blob/main/Validation%20HTML%20-%20CSS/Relat%C3%B3rio_HTML_val.PNG "Validação do HTML").
+- CSS Validation
+![CSS Validation](https://github.com/INF2021-PW-G04/React_APP_Oficinas/blob/main/Validation%20HTML%20-%20CSS/Relat%C3%B3rio_CSS_val.PNG "Validação do CSS").
+![CSS Validation2](https://github.com/INF2021-PW-G04/React_APP_Oficinas/blob/main/Validation%20HTML%20-%20CSS/Relat%C3%B3rio_CSS_val_2.PNG "Validação do CSS").
 
 
 ## Technologies
@@ -40,6 +47,7 @@ The proposal for this work is a web application that aims to help in the managem
 
 ### Project presentation
 - Project report: [Project report](https://github.com/INF2021-PW-G04/React_APP_Oficinas/blob/main/Relatorio_M2.pdf)
+- PowerPoin presentation: [Project presentation](https://github.com/INF2021-PW-G04/React_APP_Oficinas/blob/main/PW04-M2.pptx)
 
 ### Project database
 - Database export: [DB_export_file.sql](https://github.com/INF2021-PW-G04/React_APP_Oficinas/blob/main/DataBase%20-%20MySql/script_db.sql)
@@ -56,5 +64,4 @@ The proposal for this work is a web application that aims to help in the managem
 ## Teacher
 
 - Marco Amaro Oliveira [@MarcoOliveira](https://github.com/marcoamarooliveira)
-
 
